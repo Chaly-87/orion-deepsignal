@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:15,000
+ORION DeepSignal — an autonomous agent that investigates Solana markets with live CoinGecko data. It never trades: it investigates, scores risk, and proves every number.
+
+2
+00:00:15,000 --> 00:00:35,000
+Every cycle, the agent discovers trending, top-volume and new pools — 60 pools analysed, 15 full briefs, with no human intervention.
+
+3
+00:00:35,000 --> 00:00:55,000
+Each token gets an 8-dimension Risk Fingerprint and a confidence score with hard caps. When the data is not enough, the agent refuses to conclude — it says "insufficient evidence" instead of inventing.
+
+4
+00:00:55,000 --> 00:01:20,000
+Anomalies trigger autonomous investigations: hypotheses crossed across volume windows, trader breadth and cross-pool prices, ending supported, contradicted or explicitly unresolved.
+
+5
+00:01:20,000 --> 00:01:45,000
+Every analysis is traceable: endpoint, timestamp, methodology and the SHA-256 of the raw payload. An independent verifier recomputes the hashes — integrity proven, never confused with truth of the source.
+
+6
+00:01:45,000 --> 00:02:10,000
+Decisions are paper-only and evaluated next cycle — no look-ahead: entries freeze at decision time, and fees and slippage are always deducted.
+
+7
+00:02:10,000 --> 00:02:30,000
+The Agent Activity Monitor shows everything the agent actually did, with timestamps. If an API fails, retry with backoff and automatic fallback keep the cycle alive — proven with a forced failure.
+
+8
+00:02:30,000 --> 00:02:45,000
+ORION DeepSignal. Autonomous investigation, reproducible evidence, zero funds moved. Powered by LumiaProAI.

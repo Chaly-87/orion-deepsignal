@@ -1,0 +1,36 @@
+# ORION DeepSignal — systemd unit (alternative to Docker on the VPS)
+# Install: copy the built app to /opt/deepsignal, create the system user
+# `deepsignal`, place secrets (optional) in /etc/deepsignal/deepsignal.env
+# (root:deepsignal, chmod 640), then:
+#   sudo cp deploy/deepsignal.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now deepsignal
+[Unit]
+Description=ORION DeepSignal — autonomous Solana research agent (paper-only)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=deepsignal
+Group=deepsignal
+WorkingDirectory=/opt/deepsignal
+Environment=NODE_ENV=production
+Environment=PORT=8790
+Environment=SCAN_INTERVAL_MS=300000
+Environment=DATA_DIR=/var/lib/deepsignal/data
+Environment=EVIDENCE_DIR=/var/lib/deepsignal/evidence
+EnvironmentFile=-/etc/deepsignal/deepsignal.env
+ExecStart=/usr/bin/node dist/index.js serve
+Restart=on-failure
+RestartSec=10
+# Hardening: no privileges, no writes outside the state directories.
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/deepsignal
+MemoryMax=512M
+CPUQuota=100%
+
+[Install]
+WantedBy=multi-user.target

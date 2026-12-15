@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root{
+  --bg:#040b14; --panel:#081524; --panel2:#0a1c30; --line:rgba(94,234,212,.16);
+  --teal:#2dd4bf; --cyan:#38bdf8; --amber:#fbbf24; --red:#fb7185; --ink:#e6f4f1; --mut:#8fb3ad;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+::selection{background:rgba(45,212,191,.35)}
+.skip-link{position:fixed;top:.75rem;left:.75rem;z-index:100;transform:translateY(-300%);background:#fff;color:#0b1220;padding:.65rem 1.1rem;border-radius:9999px;font-weight:700;font-size:.875rem;transition:transform .15s ease}
+.skip-link:focus{transform:translateY(0)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px;border-radius:4px}
+main:focus{outline:none}
+.glass{background:linear-gradient(160deg,rgba(13,34,54,.92),rgba(6,17,29,.96));border:1px solid var(--line);border-radius:1.25rem;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.chip{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);border-radius:999px;padding:.2rem .6rem;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.scroll-thin::-webkit-scrollbar{height:6px;width:6px}
+.scroll-thin::-webkit-scrollbar-thumb{background:rgba(45,212,191,.35);border-radius:99px}
+@keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:.35}}
+.pulse-dot{animation:pulse-dot 1.6s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}

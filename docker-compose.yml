@@ -1,0 +1,36 @@
+# ORION DeepSignal — VPS deployment (LumiaProAI)
+# Backend API + autonomous scanner. Dashboard is a static build served
+# separately (any static host / reverse proxy) and talks to this API.
+# No credentials in this file: the optional CoinGecko Analyst key is read
+# from a root-only env file on the VPS (see docs/VPS-INTEGRATION.md).
+services:
+  deepsignal:
+    build: .
+    image: orion-deepsignal:0.1.0
+    container_name: orion-deepsignal
+    restart: unless-stopped
+    env_file:
+      - /etc/deepsignal/deepsignal.env   # root-only, chmod 600; may be empty (keyless MCP works)
+    environment:
+      PORT: "8790"
+      SCAN_INTERVAL_MS: "300000"
+      DATA_DIR: /app/data
+      EVIDENCE_DIR: /app/evidence
+    ports:
+      - "127.0.0.1:8790:8790"   # localhost only; expose via reverse proxy with TLS + auth
+    volumes:
+      - deepsignal-data:/app/data
+      - deepsignal-evidence:/app/evidence
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    mem_limit: 512m
+    cpus: 1.0
+
+volumes:
+  deepsignal-data:
+  deepsignal-evidence:
