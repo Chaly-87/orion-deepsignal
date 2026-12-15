@@ -9,9 +9,9 @@ signed, and nothing here is investment advice.**
 
 ## Demo
 
-▶️ **Watch the demo (2:43, English narration):** [deepsignal-demo-narrado-en.mp4](docs/demo/deepsignal-demo-narrado-en.mp4)
+▶️ **Watch the demo (2:43, English narration):** https://youtu.be/ooVF9qC9y9g
 
-<!-- YOUTUBE_URL_PLACEHOLDER: replace this line with the YouTube watch URL after upload -->
+The same video file also lives in this repo: [deepsignal-demo-narrado-en.mp4](docs/demo/deepsignal-demo-narrado-en.mp4).
 
 The demo shows one full autonomous cycle: discovery, risk gating, investigations, evidence and paper decisions — recorded from the real dashboard, not a mockup. Note: GitHub cannot preview MP4 files of this size inline; use the download button on the file page, or watch on YouTube once the link above is filled in.
 
