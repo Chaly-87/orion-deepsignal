@@ -1,6 +1,6 @@
 # ORION DeepSignal — Guião do Vídeo Demo (≤ 3 min)
 
-**Vídeo gravado:** `docs/demo/deepsignal-demo.mp4` (70 s, 1440×900, dados live da API :8790).
+**Vídeo demo principal (submissão):** `docs/demo/deepsignal-demo-narrado-en.mp4` (163,5 s, narração EN aprovada pelo Founder em 15 dez 2026, legendas EN). Versão sem voz: `docs/demo/deepsignal-demo.mp4` (163,5 s). Script da narração: `docs/demo/deepsignal-narracao-en.md`.
 **Capturas:** `docs/demo/01-hero-radar.png` … `07-actividade.png`.
 Gravação: Playwright/Chromium real sobre o dashboard com a API do agente ligada
 (ciclo real, não mockup). Para regravar: `npm run serve` (API) + servir `dashboard/dist`,
