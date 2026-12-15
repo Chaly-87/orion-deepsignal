@@ -7,6 +7,18 @@ scores its own confidence, investigates anomalies autonomously, and records
 every claim against hashed evidence. **No funds are moved, no transactions are
 signed, and nothing here is investment advice.**
 
+## Demo
+
+▶️ **Watch the demo (2:43, English narration):** [deepsignal-demo-narrado-en.mp4](docs/demo/deepsignal-demo-narrado-en.mp4)
+
+<!-- YOUTUBE_URL_PLACEHOLDER: replace this line with the YouTube watch URL after upload -->
+
+The demo shows one full autonomous cycle: discovery, risk gating, investigations, evidence and paper decisions — recorded from the real dashboard, not a mockup. Note: GitHub cannot preview MP4 files of this size inline; use the download button on the file page, or watch on YouTube once the link above is filled in.
+
+| Radar | Risk map | Evidence |
+|---|---|---|
+| ![Radar](docs/demo/01-hero-radar.png) | ![Risk](docs/demo/03-risco.png) | ![Evidence](docs/demo/05-evidencias.png) |
+
 ## How CoinGecko API is used
 
 - **Primary transport — CoinGecko MCP (keyless):** `https://mcp.api.coingecko.com/mcp`
